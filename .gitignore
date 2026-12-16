@@ -1,0 +1,12 @@
+# datasets, checkpoints, experiment outputs, Claude's scripts and scratch
+data/
+runs/
+checkpoints/
+logs/
+claude/
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
